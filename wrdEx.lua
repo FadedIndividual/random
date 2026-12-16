@@ -1,13 +1,3 @@
---[[
-	Redistributed by https://wearedevs.net/scripts
-	License: https://github.com/AZYsGithub/DexPlusPlus/blob/main/LICENSE
-
-	Dex++
-	Version 3.0
-	Developed by Chillz
-	Dex++ is a revival of Moon's Dex, made to fulfill Moon's Dex prophecy.
-]]
-
 local selection
 local nodes = {}
 
